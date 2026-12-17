@@ -37,11 +37,9 @@ A estratégia consistia em usar o par de motores de **500 RPM** para locomoção
 
 ## 🖼️ Chassi e Modelagem CAD
 
-*(Substitua os caminhos abaixo pelos links/arquivos das imagens salvas no seu repositório)*
-
-| Vista Lateral | Vista em Perspectiva |
-| :---: | :---: |
-| ![Vista Lateral Atom](docs/images/atom_lateral.png) | ![Vista em Perspectiva Atom](docs/images/atom_perspectiva.png) |
+| Vista em Perspectiva |
+| :---: |
+| ![Vista em Perspectiva Atom](images/atom_perspectiva.png) |
 
 ---
 
