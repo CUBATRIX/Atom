@@ -60,3 +60,9 @@ Apesar de ter apresentado um desempenho muito satisfatório no **TRIF de 2025**,
 ### Conclusão
 
 Para um primeiro protótipo, o resultado foi decente, mas abaixo do esperado — servindo como base fundamental para o desenvolvimento do seu sucessor, o **\[Qmega\]**.
+
+---
+
+## 👥 Autores e Créditos
+
+* **Arthur Hirury Hwang Bo** — Modelagem 3D, Mecânica e Eletrônica
